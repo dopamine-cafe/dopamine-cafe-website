@@ -27,7 +27,7 @@ jobs:
       - name: Extract website package
         run: |
           mkdir -p public
-          unzip -q Dopamine-Cafe.zip -d public
+          unzip -q Dopamine-Cafe-updated.zip -d public
           rm -f public/_headers public/.dopamine-build
 
       - name: Configure GitHub Pages
