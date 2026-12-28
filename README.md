@@ -1,7 +1,13 @@
-# Dopamine Cafe — GitHub Pages
+# Dopamine Cafe
 
-Website statis Dopamine Cafe — Your Daily Dopamine Booster.
+Website Dopamine Cafe — Your Daily Dopamine Booster.
+
+## Live site
+
+https://dopamine-cafe.github.io/dopamine-cafe-website/
 
 ## Deploy
 
-Unggah situs ke repository ini dengan `index.html` di root repository, lalu aktifkan GitHub Pages dari branch `main` dan folder `/(root)`. Semua isi folder `assets/` harus ikut diunggah agar gambar, font, dan animasi berfungsi.
+Situs disimpan dalam `Dopamine-Cafe.zip`. Workflow `.github/workflows/deploy-pages.yml` mengekstrak paket dan menerbitkannya melalui GitHub Pages setiap kali ada commit baru di branch `main`.
+
+Untuk memperbarui situs, ganti `Dopamine-Cafe.zip` dengan paket terbaru lalu commit ke `main`.
