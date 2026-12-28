@@ -8,6 +8,6 @@ https://dopamine-cafe.github.io/dopamine-cafe-website/
 
 ## Deploy
 
-Situs disimpan dalam `Dopamine-Cafe.zip`. Workflow `.github/workflows/deploy-pages.yml` mengekstrak paket dan menerbitkannya melalui GitHub Pages setiap kali ada commit baru di branch `main`.
+Workflow `.github/workflows/deploy-pages.yml` menerbitkan `Dopamine-Cafe-updated.zip` ke GitHub Pages setiap ada commit baru di branch `main`.
 
-Untuk memperbarui situs, ganti `Dopamine-Cafe.zip` dengan paket terbaru lalu commit ke `main`.
+Untuk memperbarui situs, ganti paket `Dopamine-Cafe-updated.zip` dengan hasil build terbaru, lalu commit ke branch `main`.
